@@ -36,6 +36,13 @@
 * index on white_id
 * status must be either PENDING or FINISHED
 
+# forums
+
+|    column name    | data type  | details  |
+| ----------------- |:----------:| ---------|
+|       `id`        |   integer  | not null, primary key |
+|    `category`     |   string  | not null |
+
 # posts
 
 |    column name    | data type  | details  |
@@ -44,10 +51,12 @@
 |    `author_id`     |   integer  | not null, foreign_key, indexed |
 |   `title`  |   string   | not null |
 |   `body`  |   string   | not null |
+|    `forum_id | integer | not null, foreign_key, indexed |
 |    `created_at`   |  datetime  | not null |
 |    `updated_at`   |  datetime  | not null |
 
 * author_id indexed
+* forum_id indexed
 
 # comments
 
