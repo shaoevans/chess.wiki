@@ -32,7 +32,24 @@
          games: [2]
       },
     },
-
+    forums: {
+      1: {
+        category: "General-chess-questions",
+        posts: [1,2,3,4,5]
+      }
+    }
+    posts: {
+      1: {
+        title: "what do i do vs d4 opener"
+        comments: [1,2,3,4,5]
+      }
+    }
+    comments: {
+       1: {
+         body: "my opponent just owned me with d4 what do"
+         author: "chess_god123"
+       }
+    }
   },
   ui: {
     loading: true/false
