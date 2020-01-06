@@ -50,8 +50,7 @@
 |       `id`        |   integer  | not null, primary key |
 |    `author_id`     |   integer  | not null, foreign_key, indexed |
 |   `title`  |   string   | not null |
-|   `body`  |   string   | not null |
-|    `forum_id | integer | not null, foreign_key, indexed |
+|    `forum_id` | integer | not null, foreign_key, indexed |
 |    `created_at`   |  datetime  | not null |
 |    `updated_at`   |  datetime  | not null |
 
