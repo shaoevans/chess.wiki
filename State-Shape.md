@@ -1,4 +1,4 @@
-{
+```{
   entities: {
     games: {
        1: {
@@ -43,4 +43,4 @@
     postFormTitle: ["Post title cannot be blank"]
   },
   session: { currentUserId: 25 }
-}
+}```
