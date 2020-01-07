@@ -14,11 +14,11 @@ ________________________________________________
 * * SessionForm
 * `/signup`
 * * SessionForm
-* `/games/:gameId
+* `/games/:gameId`
 * * ChessGame
 * `/forums`
 * * Forums
-* `/forums/:topicName
-* * ForumTopic
+* `/forums/:forumId
+* * ForumCategory
 * `/forums/:topicName/:postId
 * * Post
