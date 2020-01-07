@@ -17,10 +17,10 @@
 ## `forums`
 
 * `GET /api/forums` - returns all forums
-* `GET /api/forums/:forumId` - returns forum with :forumId
+* `GET /api/forums/:forum_id` - returns forum with :forumId
 
 ## `posts`
 
-* `POST /api/forums/:forumId/posts` - create new post in forum
-* `GET /api/forums/:forumId/posts` - returns all posts in forum
+* `POST /api/forums/:forum_id/posts` - create new post in forum
+* `GET /api/forums/:forum_id/posts` - returns all posts in forum
 
