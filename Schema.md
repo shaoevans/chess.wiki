@@ -70,12 +70,13 @@
 
 * author_id, post_id indexed
 
-# articles
+# blogs
 
 |    column name    | data type  | details  |
 | ----------------- |:----------:| ---------|
 |       `id`        |   integer  | not null, primary key |
 |    `author_id`     |   integer  | not null, foreign_key, indexed |
+|  `description`    | string      | not null |
 |   `body`  |   string   | not null |
 |    `created_at`   |  datetime  | not null |
 |    `updated_at`   |  datetime  | not null |
